@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whack Of Mole</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app">
+
+        <!-- START PAGE -->
+        <section id="startPage" class="screen active">
+            <div class="start-card">
+                <div class="main-emoji">🐹</div>
+                <h1>WHACK OF MOLE</h1>
+                <p class="subtitle">Catch the moles and become the champion!</p>
+
+                <div class="instructions">
+                    <h3>HOW TO PLAY</h3>
+                    <p>🎯 Click the mole to earn points.</p>
+                    <p>⏱️ Each level lasts 30 seconds.</p>
+                    <p>⭐ Get at least 5 hits to complete a level.</p>
+                    <p>🏆 Complete all 10 levels to win.</p>
+                </div>
+
+                <button class="main-button" id="startButton">START GAME</button>
+            </div>
+        </section>
+
+        <!-- DIFFICULTY PAGE -->
+        <section id="difficultyPage" class="screen">
+            <div class="start-card">
+                <h1>SELECT DIFFICULTY</h1>
+                <p class="subtitle">Choose your challenge</p>
+
+                <button class="difficulty-button easy" data-speed="1000">EASY</button>
+                <button class="difficulty-button medium" data-speed="700">MEDIUM</button>
+                <button class="difficulty-button hard" data-speed="500">HARD</button>
+
+                <button class="secondary-button" id="difficultyBack">BACK</button>
+            </div>
+        </section>
+
+        <!-- GAME PAGE -->
+        <section id="gamePage" class="screen">
+            <div class="game-container">
+
+                <header class="game-header">
+                    <h1>🐹 WHACK OF MOLE</h1>
+                    <div class="stats">
+                        <div class="stat-box">
+                            <span>LEVEL</span>
+                            <strong id="levelDisplay">1 / 10</strong>
+                        </div>
+                        <div class="stat-box">
+                            <span>TIME</span>
+                            <strong id="timerDisplay">30</strong>
+                        </div>
+                        <div class="stat-box">
+                            <span>SCORE</span>
+                            <strong id="scoreDisplay">0</strong>
+                        </div>
+                    </div>
+                    <div class="level-progress">
+                        <span id="levelScoreDisplay">Level hits: 0 / 5</span>
+                        <div class="progress-track">
+                            <div id="progressBar"></div>
+                        </div>
+                    </div>
+                </header>
+
+                <div class="game-board" id="gameBoard"></div>
+
+                <p class="game-tip">Click the mole before it disappears!</p>
+                <button class="secondary-button" id="gameMenuButton">MAIN MENU</button>
+            </div>
+        </section>
+
+        <!-- LEVEL COMPLETE PAGE -->
+        <section id="levelCompletePage" class="screen">
+            <div class="result-card">
+                <div class="result-emoji">🎉</div>
+                <h1>LEVEL COMPLETE!</h1>
+                <p id="levelCompleteMessage">Great job!</p>
+                <p id="levelCompleteScore"></p>
+                <button class="main-button" id="nextLevelButton">NEXT LEVEL</button>
+                <button class="secondary-button" id="levelMenuButton">MAIN MENU</button>
+            </div>
+        </section>
+
+        <!-- GAME OVER PAGE -->
+        <section id="gameOverPage" class="screen">
+            <div class="result-card">
+                <div class="result-emoji">😢</div>
+                <h1>GAME OVER</h1>
+                <p>You did not reach 5 hits in this level.</p>
+                <p id="gameOverScore"></p>
+                <button class="main-button" id="playAgainButton">PLAY AGAIN</button>
+                <button class="secondary-button" id="gameOverMenuButton">MAIN MENU</button>
+            </div>
+        </section>
+
+        <!-- VICTORY PAGE -->
+        <section id="victoryPage" class="screen">
+            <div class="result-card">
+                <div class="result-emoji">🏆</div>
+                <h1>YOU WIN!</h1>
+                <p>Congratulations! You completed all 10 levels!</p>
+                <p id="victoryScore"></p>
+                <button class="main-button" id="victoryPlayAgainButton">PLAY AGAIN</button>
+                <button class="secondary-button" id="victoryMenuButton">MAIN MENU</button>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
